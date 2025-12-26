@@ -4,31 +4,31 @@ export function App() {
     return (
         <div className={'music-player'}>
             <h4>1. Классы</h4>
-            <h1 id={'title'} style={
-                {
-                    color: 'blue',
-                    backgroundColor: 'yellow',
-                    border: '2px solid red'
-                }
-            }>Мой музыкальный плеер</h1>
+            <h1 id={'title'} className={'player-title'}>
+                Мой музыкальный плеер
+            </h1>
             <hr/>
 
             <h4>2. maxlength</h4>
             <input
+                className={'form-control'}
                 type={'search'}
                 id={'search'}
                 placeholder={'Поиск музыки'}
                 maxLength={50} value={'Начните печатать...'}
+                disabled={true}
             />
             <hr/>
 
             <h4>3. rows, cols, maxLength, readonly</h4>
             <textarea
+                className={'form-control'}
                 placeholder={'Оставьте комментарий к треку...'}
                 rows={3}
                 cols={40}
                 maxLength={200}
                 readOnly={true}
+                disabled={true}
             ></textarea>
             <hr/>
 
